@@ -1,49 +1,49 @@
-# X402 收款系统
+# X402 Payment Collector
 
-基于 X402 协议的 Solana 链上收款系统，支持在 x402scan 上进行收款。
+A Solana-based payment collection system using X402 protocol, designed for seamless integration with x402scan.
 
-## 功能特性
+## Features
 
-- 🚀 **X402 协议集成**：基于 HTTP 402 状态码的支付协议
-- 💰 **智能收款**：每次固定收取 1 USDC
-- 📊 **自动停止**：达到 10 万 USDC 后自动停止收款
-- 📝 **记录追踪**：记录每个地址的付款金额和次数
-- 🌐 **Web 界面**：实时显示收款状态和统计信息
-- 🔒 **安全验证**：通过 Helius API 验证交易签名
+- 🚀 **X402 Protocol Integration**: HTTP 402 status code based payment protocol
+- 💰 **Smart Collection**: Fixed 1 USDC per payment
+- 📊 **Auto-Stop Mechanism**: Automatically stops at 100k USDC
+- 📝 **Transaction Tracking**: Records payment amounts, counts, and timestamps per address
+- 🌐 **Web Interface**: Real-time payment progress and statistics dashboard
+- 🔒 **Secure Verification**: Transaction validation via Helius API
 
-## 技术栈
+## Tech Stack
 
-- **后端**：Node.js + Express
-- **数据库**：PostgreSQL (Railway)
-- **区块链**：Solana + Helius API
-- **托管**：Railway
-- **协议**：X402
+- **Backend**: Node.js + Express
+- **Database**: PostgreSQL (Railway)
+- **Blockchain**: Solana + Helius API
+- **Hosting**: Railway
+- **Protocol**: X402
 
-## 快速开始
+## Quick Start
 
-详细的使用说明和部署指南请查看 [v1/README.md](v1/README.md)
+For detailed usage instructions and deployment guide, see [v1/README.md](v1/README.md)
 
-## 项目结构
+## Project Structure
 
 ```
 x402/
 └── v1/
-    ├── server.js              # 主服务器文件
-    ├── helius-client.js       # Helius API 客户端
-    ├── database.js            # 数据库管理器
-    ├── package.json           # 依赖配置
-    ├── railway.json           # Railway 配置
-    ├── env.example            # 环境变量模板
+    ├── server.js              # Main server file
+    ├── helius-client.js       # Helius API client
+    ├── database.js            # Database manager
+    ├── package.json           # Dependencies configuration
+    ├── railway.json           # Railway deployment config
+    ├── env.example            # Environment variables template
     ├── public/
-    │   └── index.html         # Web 界面
-    └── README.md              # 详细文档
+    │   └── index.html         # Web interface
+    └── README.md              # Detailed documentation
 ```
 
-## 部署
+## Deployment
 
-本项目使用 Railway 进行部署，支持一键部署。详细步骤请参考 [v1/README.md](v1/README.md)
+This project is designed for Railway deployment with one-click setup. See [v1/README.md](v1/README.md) for detailed steps.
 
-## 环境变量
+## Environment Variables
 
 ```env
 HELIUS_API_KEY=your_helius_api_key_here
@@ -51,7 +51,7 @@ COLLECTOR_WALLET=your_solana_wallet_address_here
 NODE_ENV=production
 ```
 
-## 许可证
+## License
 
 MIT License
 

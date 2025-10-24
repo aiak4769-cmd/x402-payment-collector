@@ -2,7 +2,7 @@
 
 A high-performance Solana-based payment collection system using X402 protocol, Railway hosting, and Helius API integration.
 
-## 🚀 Features
+## Features
 
 - **X402 Protocol Integration**: HTTP 402 status code based payment protocol
 - **Smart Collection Control**: Fixed 1 USDC per payment, auto-stop at 100k USDC
@@ -11,7 +11,7 @@ A high-performance Solana-based payment collection system using X402 protocol, R
 - **Real-time Monitoring**: Beautiful web interface showing collection progress and statistics
 - **High Performance**: 20-50 payments per second using Helius API
 
-## 📊 Performance
+## Performance
 
 - **Throughput**: 20-50 payments/second
 - **Response Time**: 200-500ms
@@ -19,7 +19,7 @@ A high-performance Solana-based payment collection system using X402 protocol, R
 - **Helius API**: 100-300ms
 - **Cost**: $0/month (free tier)
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend**: Node.js + Express
 - **Database**: PostgreSQL (Railway)
@@ -27,7 +27,7 @@ A high-performance Solana-based payment collection system using X402 protocol, R
 - **Hosting**: Railway
 - **Protocol**: X402
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -52,9 +52,8 @@ A high-performance Solana-based payment collection system using X402 protocol, R
 1. **Create Railway Project**
    ```bash
    # Push code to GitHub repository
-   git add .
-   git commit -m "Initial commit"
-   git push origin main
+   git remote add origin https://github.com/your-username/your-repo.git
+   git push -u origin main
    ```
 
 2. **Deploy on Railway**
@@ -92,7 +91,7 @@ curl https://your-app.railway.app/api/stats
 curl https://your-app.railway.app/api/pay
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 v1/
@@ -102,13 +101,12 @@ v1/
 ├── package.json           # Dependencies
 ├── railway.json           # Railway configuration
 ├── env.example            # Environment variables template
-├── test.js                # Test suite
 ├── public/
 │   └── index.html         # Web interface
 └── README.md              # This file
 ```
 
-## 🔧 API Endpoints
+## API Endpoints
 
 ### Payment Request
 ```http
@@ -147,7 +145,7 @@ GET /api/test-helius
 GET /health
 ```
 
-## 🗄️ Database Schema
+## Database Schema
 
 ### payments table
 - `id`: Primary key
@@ -162,7 +160,7 @@ GET /health
 - `total_payments`: Total payment count
 - `is_active`: Collection active status
 
-## 🔒 Security Features
+## Security Features
 
 - Transaction signature verification
 - Duplicate payment prevention
@@ -170,7 +168,7 @@ GET /health
 - Address verification
 - Automatic collection limit enforcement
 
-## 📈 Monitoring
+## Monitoring
 
 - Real-time statistics dashboard
 - Payment progress tracking
@@ -178,7 +176,7 @@ GET /health
 - Helius API connection status
 - Database health monitoring
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -202,7 +200,7 @@ GET /health
    - Ensure all dependencies installed
    - Review startup logs
 
-## 💰 Cost Analysis
+## Cost Analysis
 
 ### Free Tier Usage
 - **Railway**: $0/month (500 hours)
@@ -214,7 +212,7 @@ GET /health
 - **Helius Paid**: $99/month (higher quota)
 - **Total**: $104/month
 
-## 🎯 Performance Optimization
+## Performance Optimization
 
 ### RPC Optimization
 - Multiple RPC endpoints
@@ -231,11 +229,11 @@ GET /health
 - Async processing
 - Load balancing
 
-## 📝 License
+## License
 
 MIT License
 
-## 🤝 Support
+## Support
 
 For issues and questions:
 1. Check troubleshooting section
